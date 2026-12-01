@@ -1,0 +1,5 @@
+torch>=2.7,<3
+transformers>=5.10.2,<6
+sentence-transformers>=5.7,<6
+huggingface-hub>=1,<3
+numpy>=1.26,<3
